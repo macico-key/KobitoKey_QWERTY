@@ -93,12 +93,12 @@
 
         bindings = <&kp RIGHT>,
                    <&kp LEFT>,
-                   <&kp DOWN>,
-                   <&kp UP>;
+                   <&kp UP>,
+                   <&kp DOWN>;
 
         mode = <1>;
-        tick = <40>;
-        threshold = <10>;
+        tick = <20>;
+        threshold = <3>;
         wait-ms = <0>;
         tap-ms = <10>;
 
@@ -110,18 +110,19 @@
 &tb_right_listener {
     status = "okay";
 
-    input-processors =
-        <&sensor_rotation_right>,
-        <&zip_temp_layer 3 5000>;
-
     arrow_mode {
         layers = <2>;
 
         input-processors =
             <&sensor_rotation_right>,
-            <&zip_arrow_keys>,
             <&zip_xy_scaler 0 1>;
+            <&zip_arrow_keys>;
     };
+    
+    input-processors =
+        <&sensor_rotation_right>,
+        <&zip_temp_layer 3 5000>;
+
 };
 
 
