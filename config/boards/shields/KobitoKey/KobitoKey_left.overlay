@@ -107,23 +107,32 @@
 };
 
 
+
 &tb_right_listener {
     status = "okay";
+
+    input-processors =
+        <&sensor_rotation_right>,
+        <&zip_temp_layer 3 5000>;
 
     arrow_mode {
         layers = <2>;
 
         input-processors =
             <&sensor_rotation_right>,
-            <&zip_xy_scaler 0 1>;
             <&zip_arrow_keys>;
-    };
-    
-    input-processors =
-        <&sensor_rotation_right>,
-        <&zip_temp_layer 3 5000>;
 
+        process-next;
+    };
+
+    arrow_prevent_move {
+        layers = <2>;
+
+        input-processors =
+            <&zip_xy_scaler 0 1>;
+    };
 };
+
 
 
 &zip_temp_layer {
