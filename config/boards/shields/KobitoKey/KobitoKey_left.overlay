@@ -97,8 +97,8 @@
                    <&kp DOWN>;
 
         mode = <1>;
-        tick = <20>;
-        threshold = <3>;
+        tick = <30>;
+        threshold = <5>;
         wait-ms = <0>;
         tap-ms = <10>;
 
