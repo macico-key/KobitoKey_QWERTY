@@ -39,6 +39,18 @@
             bindings = <&kp LG(TAB)>;
             key-positions = <21 22 23>;
         };
+
+        combo_right_click {
+            bindings = <&mkp MB2>;
+            key-positions = <6 7>;
+            layers = <3>;
+        };
+
+        combo_mouse_close {
+            bindings = <&kp LC(W)>;
+            key-positions = <9 8>;
+            layers = <3>;
+        };
     };
 
     keymap {
@@ -76,10 +88,10 @@
         layer3 {
             label = "MOUSE";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &mkp MB1  &mkp MB3  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans  &trans
             >;
         };
     };
